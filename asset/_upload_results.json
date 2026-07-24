@@ -1,0 +1,145 @@
+[
+  {
+    "name": "bg_forest_shop.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "dcd5fecc66d4d433bcde13043e338a184d0d5cca",
+      "sizeBytes": 2165452,
+      "contentType": "image/png",
+      "placedOnNodeId": "1:2"
+    }
+  },
+  {
+    "name": "char_nuonuo_shopkeeper.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "179eefe6c13476e22844ba4979f3967174ba8a44",
+      "sizeBytes": 612320,
+      "contentType": "image/png",
+      "placedOnNodeId": "1:3"
+    }
+  },
+  {
+    "name": "icon_star_hat.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "970b26a319577b8e995e5e7b63bd108ff1444a58",
+      "sizeBytes": 426054,
+      "contentType": "image/png",
+      "placedOnNodeId": "1:4"
+    }
+  },
+  {
+    "name": "icon_rainbow_scarf.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "1cc7ad207942e88900b0923cb9223571a158bcae",
+      "sizeBytes": 559444,
+      "contentType": "image/png",
+      "placedOnNodeId": "1:5"
+    }
+  },
+  {
+    "name": "icon_magic_abacus.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "5420080556208b18d919a102b76b99be5e72e2e1",
+      "sizeBytes": 567761,
+      "contentType": "image/png",
+      "placedOnNodeId": "1:6"
+    }
+  },
+  {
+    "name": "icon_energy_jelly.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "3eca31f9745dbf1b5cf0a7e69ef46ef12604d05e",
+      "sizeBytes": 531746,
+      "contentType": "image/png",
+      "placedOnNodeId": "1:7"
+    }
+  },
+  {
+    "name": "icon_star_coin.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "a51ec616a774bc45721c31fe10eacdd94593c675",
+      "sizeBytes": 355842,
+      "contentType": "image/png",
+      "placedOnNodeId": "1:8"
+    }
+  },
+  {
+    "name": "icon_cookie_basket.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "75d20848fe6c01ad62721f51d542e2e3ec118639",
+      "sizeBytes": 653694,
+      "contentType": "image/png",
+      "placedOnNodeId": "1:9"
+    }
+  },
+  {
+    "name": "ui_title_forest_shop.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "ef4bbc55d02e69f439f0c7c2fdd2df646ecd3472",
+      "sizeBytes": 742701,
+      "contentType": "image/png",
+      "placedOnNodeId": "1:10"
+    }
+  },
+  {
+    "name": "icon_clover.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "c14195d4130874688b763f8da94130014b14dfd3",
+      "sizeBytes": 570899,
+      "contentType": "image/png",
+      "placedOnNodeId": "1:11"
+    }
+  },
+  {
+    "name": "icon_gummy_jar.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "cd3d5bda40ea472f95b19d24b606a5d79a34d806",
+      "sizeBytes": 443867,
+      "contentType": "image/png",
+      "placedOnNodeId": "1:12"
+    }
+  },
+  {
+    "name": "icon_mushroom.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "dee494b013dd0193d45dc822bce8aa38277913e8",
+      "sizeBytes": 378064,
+      "contentType": "image/png",
+      "placedOnNodeId": "1:13"
+    }
+  },
+  {
+    "name": "image5.png",
+    "status": 200,
+    "response": {
+      "success": true,
+      "imageHash": "ccac18afea12a6550d5d0f524d73212dcd2df01c",
+      "sizeBytes": 2776391,
+      "contentType": "image/png",
+      "placedOnNodeId": "1:14"
+    }
+  }
+]
